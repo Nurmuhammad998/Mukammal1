@@ -1,1 +1,1 @@
-worker: python mukammal.pyp
+worker: python mukammal.py
